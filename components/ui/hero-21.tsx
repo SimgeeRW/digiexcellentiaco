@@ -23,6 +23,8 @@ interface Hero21Props {
   loginLabel?: string;
   loginHref?: string;
   previewLabel?: string;
+  trustLabelLine1?: string;
+  trustLabelLine2?: string;
   backgroundImage?: string;
   previewImage?: string;
 }
